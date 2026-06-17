@@ -1,0 +1,40 @@
+# Compiled Object files
+*.o
+*.obj
+*.out
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Code::Blocks
+*.layout
+*.depend
+bin/
+obj/
+
+# Visual Studio Code
+.vscode/
+
+# Claude
+.claude/
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+
+# Task source duplicates
+source/
